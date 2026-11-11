@@ -6,6 +6,12 @@ automatizált árajánlat-készítés és költségkövetés.
 
 **Stack:** React (Vite) · Node.js / Express · PostgreSQL · nginx · Docker · Cloudflare Tunnel
 
+## Dokumentáció
+
+- [docs/UTMUTATO.md](docs/UTMUTATO.md) – felhasználói rövid útmutató (érdeklődések, árajánlat, költségek, árak módosítása)
+- [docs/AUDIT.md](docs/AUDIT.md) – IT-biztonsági és adatvédelmi audit, tesztek, javaslatok
+- [TUNNEL.md](TUNNEL.md) – telepítés, üzemeltetés, mentés és visszaállítás
+
 ## Architektúra
 
 ```
@@ -187,5 +193,5 @@ van, a Kuperta Kft. adataival kitöltve.
 - [ ] Ügyfélportál (az ügyfél online elfogadhatja az ajánlatot)
 - [ ] Integráció: számlázó API (pl. Számlázz.hu / Billingo) – elfogadott ajánlatból számla
 - [ ] MNB árfolyam API (EUR alapú ajánlatokhoz)
-- [ ] Szolgáltatás-katalógus admin felület
+- [x] Szolgáltatás-katalógus admin felület (portál → Árlista)
 - [ ] E2E tesztek (Playwright), CI (GitHub Actions)

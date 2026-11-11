@@ -97,10 +97,15 @@ Ellenőrzés: a Cloudflare-en a tunnel állapota **Healthy**, és megnyílik:
 | Oldal levétele a netről, helyben marad | `docker compose stop tunnel` |
 | Minden leállítása (az adatok megmaradnak) | `docker compose --profile tunnel down` |
 | Naplók | `docker compose logs -f api` |
-| Mentés | `docker compose exec db pg_dump -U finportal finportal > mentes.sql` |
+| Mentés (2 parancs) | `docker compose exec -T db pg_dump -U finportal -Fc -f /tmp/mentes.dump finportal` majd `docker compose cp db:/tmp/mentes.dump .\mentes.dump` |
+| Visszaállítás mentésből (2 parancs) | `docker compose cp .\mentes.dump db:/tmp/mentes.dump` majd `docker compose exec -T db pg_restore -U finportal -d finportal --clean --if-exists /tmp/mentes.dump` |
 
 A konténerek `restart: unless-stopped` beállítással futnak: ha a gép újraindul, a Docker Desktop
 indulásakor maguktól visszajönnek, a tunnel is.
+
+A mentés bináris (`-Fc`) formátumú, és a konténeren belül készül, mert a PowerShell `>` átirányítása
+UTF-16 kódolású fájlt írna, amit a PostgreSQL nem tud visszatölteni. A `mentes.dump` fájlt tartsd a
+repón kívül (érzékeny ügyféladatok vannak benne), lehetőleg titkosított helyen.
 
 ## Opcionális: plusz védelem a portálra (Cloudflare Access)
 

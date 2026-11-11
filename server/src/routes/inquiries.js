@@ -27,7 +27,7 @@ const inquirySchema = z.object({
   phone: z.string().trim().max(50).regex(/^[0-9+()\-\s]*$/, 'Érvénytelen telefonszám').optional(),
   topic: z.enum(TOPICS),
   message: z.string().trim().min(10, 'Írjon legalább pár mondatot').max(3000),
-  consent: z.literal(true, { errorMap: () => ({ message: 'Az adatkezelési tájékoztató elfogadása szükséges' }) }),
+  consent: z.literal(true, { message: 'Az adatkezelési tájékoztató elfogadása szükséges' }),
   // Honeypot: emberek számára láthatatlan mező. Ha ki van töltve, bot küldte.
   website: z.string().max(200).optional(),
 });

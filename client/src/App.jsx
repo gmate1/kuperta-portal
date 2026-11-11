@@ -7,6 +7,7 @@ import Quotes from './pages/Quotes.jsx';
 import QuoteEditor from './pages/QuoteEditor.jsx';
 import Expenses from './pages/Expenses.jsx';
 import Inquiries from './pages/Inquiries.jsx';
+import Services from './pages/Services.jsx';
 
 export default function App() {
   const { user, loading, logout } = useAuth();
@@ -27,6 +28,7 @@ export default function App() {
           <NavLink to="/quotes">Árajánlatok</NavLink>
           <NavLink to="/clients">Ügyfelek</NavLink>
           <NavLink to="/expenses">Költségek</NavLink>
+          <NavLink to="/services">Árlista</NavLink>
         </nav>
         <div className="user">
           <div>{user.full_name}</div>
@@ -43,6 +45,7 @@ export default function App() {
           <Route path="/quotes/:id" element={<QuoteEditor />} />
           <Route path="/expenses" element={<Expenses />} />
           <Route path="/inquiries" element={<Inquiries />} />
+          <Route path="/services" element={<Services />} />
           <Route path="*" element={<Navigate to="/" />} />
         </Routes>
       </main>

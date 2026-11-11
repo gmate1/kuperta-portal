@@ -19,6 +19,7 @@ Végrehajtva a futó API-n, demó adatokkal (10 ügyfél, 16 ajánlat, 24 költs
 | Brute force | 6 hibás jelszó egymás után | 5× 401, 6. kérésre **423** (fiók zárolva 15 percre) ✔ |
 | Spam / DoS | 12 űrlapküldés ugyanarról az IP-ről | A korlát után **429** ✔ |
 | Bot | Kitöltött rejtett csapdamező (honeypot) | 202 válasz, de nem mentődik ✔ |
+| Chat asszisztens | Adatfelvétel a chatben (név, e-mail, üzenet) | Csak kifejezett „Elfogadom és elküldöm” után küld, ugyanazon a védett végponton (validáció, kéréskorlát) ✔ |
 | Adatvalidáció | Hozzájárulás nélküli űrlap; 150%-os kedvezmény | 400, magyar hibaüzenettel ✔ |
 | Üzleti szabályok | Elküldött ajánlat szerkesztése; ajánlattal rendelkező ügyfél törlése | 409, nem engedi ✔ |
 | Számítás | 3 × 25 000 Ft, 10% kedvezmény, 27% ÁFA | nettó 67 500 Ft, bruttó 85 725 Ft (fillérpontos) ✔ |
@@ -53,7 +54,7 @@ Egyik sem kritikus, a rendszer jelen formájában biztonságosan bemutatható.
 
 | Adat | Honnan | Cél | Jogalap | Megőrzés |
 |---|---|---|---|---|
-| Érdeklődő neve, e-mail, telefon (nem kötelező), cégnév, üzenet, IP-cím | Weboldal űrlap | Megkeresés megválaszolása, visszaélés-szűrés | Hozzájárulás (GDPR 6. cikk (1) a)) | 6 hónap, ha nem lesz belőle megbízás |
+| Érdeklődő neve, e-mail, telefon (nem kötelező), cégnév, üzenet, IP-cím | Weboldal űrlap vagy chat asszisztens | Megkeresés megválaszolása, visszaélés-szűrés | Hozzájárulás (GDPR 6. cikk (1) a)) | 6 hónap, ha nem lesz belőle megbízás |
 | Ügyfél neve, elérhetősége, adószáma | Portál | Árajánlat, szerződés | Szerződés előkészítése (6. cikk (1) b)) | Számviteli megőrzési idő |
 | Munkatárs e-mail, jelszó-hash | Portál | Hozzáférés | Jogos érdek | A munkaviszony végéig |
 | Műveleti napló (ki, mikor, mit) | Portál | Elszámoltathatóság | Jogos érdek | Az érintett rekorddal együtt |

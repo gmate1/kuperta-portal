@@ -120,3 +120,11 @@ védelem kódírás nélkül, és jól mutat a biztonsági fejezetben.
 - **502 / Bad gateway a Cloudflare-től:** a Public Hostnames-nél a Service pontosan `http://web:80` legyen.
 - **Bejelentkezés után azonnal kidob:** böngészőben töröld a portal.kuperta.hu sütijeit.
 - **A domain nem Active:** a névszerver-csere `.hu` domainnél akár fél napig is tarthat.
+
+## Ha a weboldal frissítése után a régi kinézet látszik
+
+A Cloudflare a CSS- és JS-fájlokat a saját szerverein gyorsítótárazza. Ezért a HTML-oldalak a
+`style.css?v=…`, `main.js?v=…`, `chat.css?v=…`, `chat.js?v=…` formában hivatkoznak rájuk: ha ezek
+a fájlok változnak, a `?v=` utáni értéket mind a négy HTML-oldalon át kell írni (pl. a mai dátumra),
+és a böngésző és a Cloudflare is az új fájlt kéri le. Végső esetben: Cloudflare → a domain →
+Caching → Configuration → **Purge Everything**.

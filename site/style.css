@@ -177,23 +177,23 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .pillars-band { padding-block: clamp(72px, 9vw, 128px) 12px; }
 .pillars { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .pillar { position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center; text-align: center;
-  background: var(--paper); border-radius: var(--radius); padding: clamp(40px, 4.4vw, 72px) clamp(24px, 4vw, 64px) 0; min-height: clamp(520px, 36vw, 640px); }
+  background: var(--paper); border-radius: var(--radius); padding: clamp(40px, 4.4vw, 72px) clamp(24px, 4vw, 64px); min-height: clamp(460px, 30vw, 540px); }
 .pillar h3 { font-size: clamp(30px, 3.4vw, 40px); letter-spacing: -0.035em; }
 .pillar-tag { margin-top: 10px; font-size: clamp(19px, 1.8vw, 21px); font-weight: 500; letter-spacing: -0.015em; }
 .pillar p:not(.pillar-tag) { margin-top: 12px; color: var(--ink-soft); max-width: 46ch; font-size: clamp(17px, 1.2vw, 19px); }
 .pillar > .more, .pillar-links { margin-top: 20px; font-size: 17px; }
 .pillar-links { display: flex; gap: 22px; align-items: center; justify-content: center; flex-wrap: wrap; }
-.pillar-icon { margin-top: auto; width: clamp(150px, 18vw, 200px); height: auto; transform: translateY(18%);
+.pillar-icon { margin: auto 0 0; padding-top: 32px; width: clamp(104px, 9vw, 136px); height: auto;
   fill: none; stroke: var(--blue); stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round;
   opacity: .9; transition: transform .6s var(--ease); }
-.pillar:hover .pillar-icon { transform: translateY(10%) scale(1.04); }
-.pillar-hero { grid-column: 1 / -1; background: var(--navy); color: var(--white); min-height: clamp(600px, 40vw, 720px);
+.pillar:hover .pillar-icon { transform: translateY(-4px) scale(1.04); }
+.pillar-hero { grid-column: 1 / -1; background: var(--navy); color: var(--white); min-height: clamp(520px, 34vw, 620px);
   background-image: radial-gradient(800px 360px at 50% 120%, rgba(107, 156, 214, 0.35), transparent 70%); }
 .pillar-hero h3 { font-size: clamp(40px, 5vw, 64px); }
 .pillar-hero p:not(.pillar-tag) { color: var(--on-navy); }
 .pillar-hero .pillar-tag { background: linear-gradient(100deg, #c5dcf6, #8fb8e8); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .pillar-hero .more { color: #8fb8e8; }
-.pillar-hero .pillar-icon { stroke: #8fb8e8; width: clamp(180px, 22vw, 260px); }
+.pillar-hero .pillar-icon { stroke: #8fb8e8; width: clamp(130px, 11vw, 170px); }
 .pillar-dark { background: var(--navy-2); color: var(--white); }
 .pillar-dark p:not(.pillar-tag) { color: var(--on-navy); }
 .pillar-dark .more { color: #8fb8e8; }
@@ -398,7 +398,7 @@ input[type=range]:focus-visible::-moz-range-thumb { outline: 3px solid var(--blu
   .site-header #main-nav a { padding: 14px 0; font-size: 24px; font-weight: 600; letter-spacing: -0.025em; opacity: 1; border-bottom: 0; }
   .site-header #main-nav .nav-cta { margin-top: 16px; text-align: center; font-size: 17px; padding: 12px; }
   .pillars { grid-template-columns: 1fr; }
-  .pillar { min-height: 460px; }
+  .pillar { min-height: 0; }
   .audience-list { grid-template-columns: 1fr; gap: 36px; }
 }
 @media (max-width: 640px) {

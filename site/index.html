@@ -23,6 +23,7 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menü</button>
       <nav id="main-nav" aria-label="Fő navigáció">
         <a href="/#szakteruletek">Szolgáltatások</a>
+        <a href="/#szolgaltatasok">Árak</a>
         <a href="/#folyamat">Hogyan dolgozunk</a>
         <a href="/kalkulator.html">Kalkulátor</a>
         <a href="/kapcsolat.html" class="nav-cta">Kapcsolat</a>
@@ -33,19 +34,15 @@
   <main id="tartalom">
     <section class="hero-band">
       <div class="hero wrap">
-        <div class="hero-text">
-          <h1>Előre látni, mikor fogy el a pénz.</h1>
-          <p class="lede">
-            Kis- és középvállalkozásoknak segítünk a cash-flow tervezésben, az adózásban,
-            a pályázatokban és a banki finanszírozásban. Hogy a hónap végi egyenleg
-            ne meglepetés legyen.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="/kapcsolat.html">Időpontot kérek</a>
-            <a class="btn btn-quiet" href="#szolgaltatasok">Szolgáltatások és árak</a>
-          </div>
+        <p class="eyebrow">Pénzügyi tanácsadás kis- és középvállalkozásoknak</p>
+        <h1>Előre látni, mikor fogy el a pénz.</h1>
+        <p class="lede">Cash-flow tervezés, adózás, pályázatok és banki finanszírozás. Hogy a hónap végi egyenleg ne meglepetés legyen.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="/kapcsolat.html">Időpontot kérek</a>
+          <a class="btn btn-quiet" href="#szolgaltatasok">Szolgáltatások és árak</a>
         </div>
-
+      </div>
+      <div class="wrap hero-visual">
         <figure class="ledger" aria-labelledby="chart-caption">
           <svg id="cashflow" viewBox="0 0 640 400" role="img"
                aria-label="Szemléltető cash-flow görbe: terv nélkül februárban 1,3 millió forint hiány, tervvel végig pozitív egyenleg.">
@@ -53,183 +50,196 @@
           <figcaption id="chart-caption">
             Szemléltető példa. Nő a forgalom, a vevők 60 napra fizetnek, a szállítók 15 napra kérik
             a pénzt, és februárra elfogy a keret. Tervvel ez már novemberben látszik.
-          <a href="/kalkulator.html" class="caption-link">Számolja ki a saját cégére</a>
+            <a href="/kalkulator.html" class="more">Számolja ki a saját cégére</a>
           </figcaption>
         </figure>
       </div>
-      <ul class="promises stats wrap" aria-label="Amit vállalunk">
-        <li><strong><span class="count" data-to="30">30</span> perc</strong><span>díjmentes első beszélgetés, telefonon vagy online</span></li>
-        <li><strong><span class="count" data-to="1">1</span> munkanap</strong><span>alatt válaszolunk minden megkeresésre</span></li>
-        <li><strong><span class="count" data-to="6">6</span> szolgáltatás</strong><span>átlátható, előre közölt árakon</span></li>
-        <li><strong><span class="count" data-to="100">100</span>%</strong><span>tételes, írásos ajánlat, mielőtt bármibe belekezdünk</span></li>
-      </ul>
     </section>
 
-    <section class="audience wrap" aria-labelledby="kinek">
-      <h2 id="kinek">Kinek dolgozunk</h2>
-      <dl class="audience-list">
-        <div>
-          <dt>Növekvő cégeknek</dt>
-          <dd>Ahol a forgalommal együtt nő a kintlévőség, és a nyereséges hónapok végén is szűkös a bankszámla.</dd>
-        </div>
-        <div>
-          <dt>Induló vállalkozásoknak</dt>
-          <dd>Akiknek a bank vagy a befektető üzleti tervet és számokkal alátámasztott előrejelzést kér.</dd>
-        </div>
-        <div>
-          <dt>Pályázóknak</dt>
-          <dd>Akik a szakmai részt meg tudják írni, de a pénzügyi mellékletekhez gyakorlott kéz kell.</dd>
-        </div>
-      </dl>
+    <section class="stats-band" aria-label="Amit vállalunk">
+      <ul class="stats wrap">
+        <li><strong><span class="num"><span class="count" data-to="30">30</span></span><span class="unit">perc</span></strong><span class="desc">díjmentes első beszélgetés, telefonon vagy online</span></li>
+        <li><strong><span class="num"><span class="count" data-to="1">1</span></span><span class="unit">munkanap</span></strong><span class="desc">alatt válaszolunk minden megkeresésre</span></li>
+        <li><strong><span class="num"><span class="count" data-to="6">6</span></span><span class="unit">szolgáltatás</span></strong><span class="desc">átlátható, előre közölt árakon</span></li>
+        <li><strong><span class="num"><span class="count" data-to="100">100</span>%</span><span class="unit">írásban</span></strong><span class="desc">tételes ajánlat, mielőtt bármibe belekezdünk</span></li>
+      </ul>
     </section>
 
     <section id="szakteruletek" class="pillars-band" aria-labelledby="szakter-cim">
       <div class="wrap">
         <div class="section-head">
-          <h2 id="szakter-cim">Szakterületeink</h2>
-          <p>Öt terület, ahol a legtöbbet tudunk segíteni egy kis- vagy középvállalkozásnak. Ha nem biztos benne, melyik az Öné, az első beszélgetésen kiderül.</p>
+          <h2 id="szakter-cim">Öt terület. Egy cél: a nyugodt hónapvége.</h2>
+          <p>Ha nem biztos benne, melyik az Öné, az első beszélgetésen kiderül.</p>
         </div>
         <div class="pillars">
-        <article class="pillar">
-          <svg class="pillar-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 24 L11 15 L17 19 L27 7"/><path d="M21 7 H27 V13"/><path d="M4 28 H28"/></svg>
-          <h3>Cash-flow és likviditás</h3>
-          <p class="pillar-tag">Mindig tudja, mennyi pénz lesz a számlán.</p>
-          <p>Havi előrejelzés a bevételekről és kiadásokról, figyelve a vevők és a szállítók fizetési határidejére. Ha szűkös hónap jön, időben szólunk.</p>
-          <a href="/kapcsolat.html?tema=cashflow" class="pillar-link">Erről kérdeznék</a>
-        </article>
-        <article class="pillar">
-          <svg class="pillar-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M8 4 H20 L25 9 V28 H8 Z"/><path d="M20 4 V9 H25"/><path d="M12 22 L21 13"/><circle cx="13" cy="14" r="1.6"/><circle cx="20" cy="21" r="1.6"/></svg>
-          <h3>Adótanácsadás</h3>
-          <p class="pillar-tag">A megfelelő adózási forma, meglepetések nélkül.</p>
-          <p>Átnézzük, melyik adózási forma a legkedvezőbb a cégének, és mikor milyen fizetési kötelezettség jön. A könyvelőjével együtt dolgozunk.</p>
-          <a href="/kapcsolat.html?tema=tax" class="pillar-link">Erről kérdeznék</a>
-        </article>
-        <article class="pillar">
-          <svg class="pillar-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 12 L16 5 L28 12"/><path d="M6 12 H26"/><path d="M8 15 V23 M13 15 V23 M19 15 V23 M24 15 V23"/><path d="M5 26 H27"/></svg>
-          <h3>Finanszírozás és hitel</h3>
-          <p class="pillar-tag">Felkészülten a bank elé.</p>
-          <p>Megnézzük, mekkora hitelt bír el a cég, és összeállítjuk a banki dokumentációt, hogy a kérelem elsőre rendben legyen.</p>
-          <a href="/kapcsolat.html?tema=loan" class="pillar-link">Erről kérdeznék</a>
-        </article>
-        <article class="pillar">
-          <svg class="pillar-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M7 4 H21 L25 8 V28 H7 Z"/><path d="M11 17 L14.5 20.5 L21 13"/></svg>
-          <h3>Pályázatok</h3>
-          <p class="pillar-tag">A pénzügyi melléklet, amin nem bukik el a pályázat.</p>
-          <p>A szakmai részt Ön írja, a költségvetést, a megtérülési számítást és a pénzügyi táblákat mi készítjük el, a kiírás szerint.</p>
-          <a href="/kapcsolat.html?tema=grant" class="pillar-link">Erről kérdeznék</a>
-        </article>
-        <article class="pillar">
-          <svg class="pillar-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="11"/><circle cx="16" cy="16" r="6"/><circle cx="16" cy="16" r="1.6"/></svg>
-          <h3>Üzleti terv és indulás</h3>
-          <p class="pillar-tag">Számokkal alátámasztott terv a banknak és magának.</p>
-          <p>Induló vagy bővülő vállalkozásnak: piaci feltevések, árbevétel- és költségterv, cash-flow előrejelzés, egy olyan formában, amit a bank is elfogad.</p>
-          <a href="/kapcsolat.html?tema=business_plan" class="pillar-link">Erről kérdeznék</a>
-        </article>
+          <article class="pillar pillar-hero">
+            <h3>Cash-flow és likviditás</h3>
+            <p class="pillar-tag">Mindig tudja, mennyi pénz lesz a számlán.</p>
+            <p>Havi előrejelzés a bevételekről és kiadásokról, figyelve a vevők és a szállítók fizetési határidejére. Ha szűkös hónap jön, időben szólunk.</p>
+            <div class="pillar-links">
+              <a href="/kapcsolat.html?tema=cashflow" class="btn btn-primary btn-small pillar-link">Erről kérdeznék</a>
+              <a href="/kalkulator.html" class="more">Kalkulátor</a>
+            </div>
+            <svg class="pillar-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 24 L11 15 L17 19 L27 7"/><path d="M21 7 H27 V13"/><path d="M4 28 H28"/></svg>
+          </article>
+          <article class="pillar">
+            <h3>Adótanácsadás</h3>
+            <p class="pillar-tag">A megfelelő adózási forma, meglepetések nélkül.</p>
+            <p>Átnézzük, melyik adózási forma a legkedvezőbb a cégének, és mikor milyen fizetési kötelezettség jön. A könyvelőjével együtt dolgozunk.</p>
+            <a href="/kapcsolat.html?tema=tax" class="more pillar-link">Erről kérdeznék</a>
+            <svg class="pillar-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M8 4 H20 L25 9 V28 H8 Z"/><path d="M20 4 V9 H25"/><path d="M12 22 L21 13"/><circle cx="13" cy="14" r="1.6"/><circle cx="20" cy="21" r="1.6"/></svg>
+          </article>
+          <article class="pillar">
+            <h3>Finanszírozás és hitel</h3>
+            <p class="pillar-tag">Felkészülten a bank elé.</p>
+            <p>Megnézzük, mekkora hitelt bír el a cég, és összeállítjuk a banki dokumentációt, hogy a kérelem elsőre rendben legyen.</p>
+            <a href="/kapcsolat.html?tema=loan" class="more pillar-link">Erről kérdeznék</a>
+            <svg class="pillar-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 12 L16 5 L28 12"/><path d="M6 12 H26"/><path d="M8 15 V23 M13 15 V23 M19 15 V23 M24 15 V23"/><path d="M5 26 H27"/></svg>
+          </article>
+          <article class="pillar pillar-dark">
+            <h3>Pályázatok</h3>
+            <p class="pillar-tag">A pénzügyi melléklet, amin nem bukik el a pályázat.</p>
+            <p>A szakmai részt Ön írja, a költségvetést, a megtérülési számítást és a pénzügyi táblákat mi készítjük el, a kiírás szerint.</p>
+            <a href="/kapcsolat.html?tema=grant" class="more pillar-link">Erről kérdeznék</a>
+            <svg class="pillar-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M7 4 H21 L25 8 V28 H7 Z"/><path d="M11 17 L14.5 20.5 L21 13"/></svg>
+          </article>
+          <article class="pillar">
+            <h3>Üzleti terv és indulás</h3>
+            <p class="pillar-tag">Számokkal alátámasztott terv a banknak és magának.</p>
+            <p>Piaci feltevések, árbevétel- és költségterv, cash-flow előrejelzés, egy olyan formában, amit a bank is elfogad.</p>
+            <a href="/kapcsolat.html?tema=business_plan" class="more pillar-link">Erről kérdeznék</a>
+            <svg class="pillar-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><circle cx="16" cy="16" r="11"/><circle cx="16" cy="16" r="6"/><circle cx="16" cy="16" r="1.6"/></svg>
+          </article>
         </div>
+      </div>
+    </section>
+
+    <section class="audience-band" aria-labelledby="kinek">
+      <div class="audience wrap">
+        <h2 id="kinek">Kinek dolgozunk</h2>
+        <dl class="audience-list">
+          <div>
+            <dt>Növekvő cégeknek</dt>
+            <dd>Ahol a forgalommal együtt nő a kintlévőség, és a nyereséges hónapok végén is szűkös a bankszámla.</dd>
+          </div>
+          <div>
+            <dt>Induló vállalkozásoknak</dt>
+            <dd>Akiknek a bank vagy a befektető üzleti tervet és számokkal alátámasztott előrejelzést kér.</dd>
+          </div>
+          <div>
+            <dt>Pályázóknak</dt>
+            <dd>Akik a szakmai részt meg tudják írni, de a pénzügyi mellékletekhez gyakorlott kéz kell.</dd>
+          </div>
+        </dl>
       </div>
     </section>
 
     <section id="szolgaltatasok" class="services" aria-labelledby="szolg-cim">
       <div class="wrap">
         <div class="section-head">
-          <h2 id="szolg-cim">Szolgáltatások és árak</h2>
+          <h2 id="szolg-cim">Árak, előre. Apró betű nélkül.</h2>
           <p>Minden munka előtt írásos, tételes árajánlatot küldünk. Az árak nettó árak, ÁFA nélkül.</p>
         </div>
-        <table class="price-list">
-          <caption class="visually-hidden">Szolgáltatások listája árakkal</caption>
-          <thead>
-            <tr><th scope="col">Szolgáltatás</th><th scope="col">Mit kap</th><th scope="col" class="num">Nettó ár</th><th scope="col"><span class="visually-hidden">Ajánlatkérés</span></th></tr>
-          </thead>
-          <tbody id="price-rows">
-            <tr><th scope="row">Pénzügyi tanácsadás</th><td>Egyedi pénzügyi tanácsadás szakértővel</td><td class="num">25 000 Ft / óra</td><td class="ask"><a href="/kapcsolat.html?tema=cashflow">Ajánlatot kérek</a></td></tr>
-            <tr><th scope="row">Adótanácsadás</th><td>Adózási kérdések, adóoptimalizálás</td><td class="num">30 000 Ft / óra</td><td class="ask"><a href="/kapcsolat.html?tema=tax">Ajánlatot kérek</a></td></tr>
-            <tr><th scope="row">Havi pénzügyi controlling</th><td>Havi riport, likviditásfigyelés</td><td class="num">120 000 Ft / hó</td><td class="ask"><a href="/kapcsolat.html?tema=cashflow">Ajánlatot kérek</a></td></tr>
-            <tr><th scope="row">Hitelkérelem előkészítése</th><td>Banki dokumentáció összeállítása</td><td class="num">150 000 Ft / alkalom</td><td class="ask"><a href="/kapcsolat.html?tema=loan">Ajánlatot kérek</a></td></tr>
-            <tr><th scope="row">Pályázati pénzügyi terv</th><td>Pályázat pénzügyi mellékleteinek elkészítése</td><td class="num">180 000 Ft / alkalom</td><td class="ask"><a href="/kapcsolat.html?tema=grant">Ajánlatot kérek</a></td></tr>
-            <tr><th scope="row">Üzleti terv készítése</th><td>Pénzügyi előrejelzéssel, cash-flow tervvel</td><td class="num">350 000 Ft / alkalom</td><td class="ask"><a href="/kapcsolat.html?tema=business_plan">Ajánlatot kérek</a></td></tr>
-          </tbody>
-        </table>
+        <div class="price-grid" id="price-rows">
+          <article class="price-card"><h3>Pénzügyi tanácsadás</h3><p>Egyedi pénzügyi tanácsadás szakértővel</p><p class="price">25 000 Ft <span>/ óra</span></p><a class="more" href="/kapcsolat.html?tema=cashflow">Ajánlatot kérek</a></article>
+          <article class="price-card"><h3>Adótanácsadás</h3><p>Adózási kérdések, adóoptimalizálás</p><p class="price">30 000 Ft <span>/ óra</span></p><a class="more" href="/kapcsolat.html?tema=tax">Ajánlatot kérek</a></article>
+          <article class="price-card"><h3>Havi pénzügyi controlling</h3><p>Havi riport, likviditásfigyelés</p><p class="price">120 000 Ft <span>/ hó</span></p><a class="more" href="/kapcsolat.html?tema=cashflow">Ajánlatot kérek</a></article>
+          <article class="price-card"><h3>Hitelkérelem előkészítése</h3><p>Banki dokumentáció összeállítása</p><p class="price">150 000 Ft <span>/ alkalom</span></p><a class="more" href="/kapcsolat.html?tema=loan">Ajánlatot kérek</a></article>
+          <article class="price-card"><h3>Pályázati pénzügyi terv</h3><p>Pályázat pénzügyi mellékleteinek elkészítése</p><p class="price">180 000 Ft <span>/ alkalom</span></p><a class="more" href="/kapcsolat.html?tema=grant">Ajánlatot kérek</a></article>
+          <article class="price-card"><h3>Üzleti terv készítése</h3><p>Pénzügyi előrejelzéssel, cash-flow tervvel</p><p class="price">350 000 Ft <span>/ alkalom</span></p><a class="more" href="/kapcsolat.html?tema=business_plan">Ajánlatot kérek</a></article>
+        </div>
       </div>
     </section>
 
-    <section id="folyamat" class="process wrap" aria-labelledby="folyamat-cim">
-      <h2 id="folyamat-cim">Hogyan dolgozunk</h2>
-      <ol class="steps">
-        <li>
-          <h3>Első beszélgetés</h3>
-          <p>Fél óra telefonon vagy online, díjmentesen. Elmondja, mi a gond, mi elmondjuk, tudunk-e segíteni.</p>
-        </li>
-        <li>
-          <h3>Átvilágítás</h3>
-          <p>Megnézzük a számokat: bankszámla, vevők, szállítók, adófizetési naptár, hitelek.</p>
-        </li>
-        <li>
-          <h3>Írásos árajánlat</h3>
-          <p>Tételesen leírjuk, mit csinálunk és mennyiért. Addig nem kezdünk, amíg el nem fogadja.</p>
-        </li>
-        <li>
-          <h3>Közös munka</h3>
-          <p>Egyszeri projekt vagy havi riport, ahogy Önnek jobb. Minden hónapban látja, hol tart a cég.</p>
-        </li>
-      </ol>
+    <section id="folyamat" class="process-band" aria-labelledby="folyamat-cim">
+      <div class="process wrap">
+        <h2 id="folyamat-cim">Négy lépés. Semmi meglepetés.</h2>
+        <ol class="steps">
+          <li><h3>Első beszélgetés</h3><p>Fél óra telefonon vagy online, díjmentesen. Elmondja, mi a gond, mi elmondjuk, tudunk-e segíteni.</p></li>
+          <li><h3>Átvilágítás</h3><p>Megnézzük a számokat: bankszámla, vevők, szállítók, adófizetési naptár, hitelek.</p></li>
+          <li><h3>Írásos árajánlat</h3><p>Tételesen leírjuk, mit csinálunk és mennyiért. Addig nem kezdünk, amíg el nem fogadja.</p></li>
+          <li><h3>Közös munka</h3><p>Egyszeri projekt vagy havi riport, ahogy Önnek jobb. Minden hónapban látja, hol tart a cég.</p></li>
+        </ol>
+      </div>
     </section>
 
-    <section id="gyik" class="faq wrap" aria-labelledby="gyik-cim">
-      <h2 id="gyik-cim">Gyakori kérdések</h2>
-      <div class="faq-list">
-        <details>
-          <summary>Mennyibe kerül az első beszélgetés?</summary>
-          <div class="faq-body"><p>Semmibe. Fél óra telefonon vagy online, amiben elmondja, mi a helyzet, mi pedig megmondjuk, tudunk-e segíteni és nagyjából mennyi munkával jár.</p></div>
-        </details>
-        <details>
-          <summary>Mit érdemes előkészíteni?</summary>
-          <div class="faq-body"><p>Az elmúlt néhány hónap bankszámlakivonatait, a nyitott vevő- és szállítói számlák listáját, valamint a hitelek és lízingek törlesztési ütemezését. Ha valami nincs meg, az sem baj: az átvilágítás során közösen összerakjuk.</p></div>
-        </details>
-        <details>
-          <summary>Miben más ez, mint a könyvelés?</summary>
-          <div class="faq-body"><p>A könyvelés a múltat rögzíti: mi történt és mennyi adót kell fizetni. A pénzügyi tanácsadás előre néz: mikor lesz szűkös a pénz, mit lehet tenni ellene, és hogyan finanszírozható a növekedés. A kettő kiegészíti egymást, a könyvelőjével is együtt tudunk dolgozni.</p></div>
-        </details>
-        <details>
-          <summary>Hogyan áll össze az ár?</summary>
-          <div class="faq-body"><p>A szolgáltatások óradíjasak vagy fix díjasak, ahogy a fenti árlistában szerepel. Minden munka előtt tételes, írásos árajánlatot küldünk, és csak az elfogadása után kezdünk.</p></div>
-        </details>
-        <details>
-          <summary>Mennyire bizalmasan kezelik az adataimat?</summary>
-          <div class="faq-body"><p>Az adatok titkosított kapcsolaton érkeznek, a belső rendszerünkhöz csak bejelentkezett munkatársak férnek hozzá, az adószámokat titkosítva tároljuk, és minden hozzáférést naplózunk. Részletek az <a href="/adatvedelem.html">adatkezelési tájékoztatóban</a>.</p></div>
-        </details>
+    <section id="gyik" class="faq-band" aria-labelledby="gyik-cim">
+      <div class="faq wrap">
+        <h2 id="gyik-cim">Gyakori kérdések</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Mennyibe kerül az első beszélgetés?</summary>
+            <div class="faq-body"><p>Semmibe. Fél óra telefonon vagy online, amiben elmondja, mi a helyzet, mi pedig megmondjuk, tudunk-e segíteni és nagyjából mennyi munkával jár.</p></div>
+          </details>
+          <details>
+            <summary>Mit érdemes előkészíteni?</summary>
+            <div class="faq-body"><p>Az elmúlt néhány hónap bankszámlakivonatait, a nyitott vevő- és szállítói számlák listáját, valamint a hitelek és lízingek törlesztési ütemezését. Ha valami nincs meg, az sem baj: az átvilágítás során közösen összerakjuk.</p></div>
+          </details>
+          <details>
+            <summary>Miben más ez, mint a könyvelés?</summary>
+            <div class="faq-body"><p>A könyvelés a múltat rögzíti: mi történt és mennyi adót kell fizetni. A pénzügyi tanácsadás előre néz: mikor lesz szűkös a pénz, mit lehet tenni ellene, és hogyan finanszírozható a növekedés. A kettő kiegészíti egymást, a könyvelőjével is együtt tudunk dolgozni.</p></div>
+          </details>
+          <details>
+            <summary>Hogyan áll össze az ár?</summary>
+            <div class="faq-body"><p>A szolgáltatások óradíjasak vagy fix díjasak, ahogy a fenti árlistában szerepel. Minden munka előtt tételes, írásos árajánlatot küldünk, és csak az elfogadása után kezdünk.</p></div>
+          </details>
+          <details>
+            <summary>Mennyire bizalmasan kezelik az adataimat?</summary>
+            <div class="faq-body"><p>Az adatok titkosított kapcsolaton érkeznek, a belső rendszerünkhöz csak bejelentkezett munkatársak férnek hozzá, az adószámokat titkosítva tároljuk, és minden hozzáférést naplózunk. Részletek az <a href="/adatvedelem.html">adatkezelési tájékoztatóban</a>.</p></div>
+          </details>
+        </div>
       </div>
     </section>
 
     <section class="cta-band" aria-labelledby="cta-cim">
       <div class="wrap cta-row">
-        <div>
-          <h2 id="cta-cim">Beszéljük át a számokat</h2>
-          <p>Az első beszélgetés fél óra, díjmentes. Írja le röviden, miben segíthetünk, és egy munkanapon belül jelentkezünk.</p>
-        </div>
+        <h2 id="cta-cim">Beszéljük át a számokat.</h2>
+        <p>Az első beszélgetés fél óra, díjmentes. Írja le röviden, miben segíthetünk, és egy munkanapon belül jelentkezünk.</p>
         <a class="btn btn-primary" href="/kapcsolat.html">Időpontot kérek</a>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-row">
-      <a href="/" class="logo"><img src="/img/logo.png" width="1288" height="238" alt="Kuperta – Az összetett pénzügy!"></a>
-      <a href="/kalkulator.html">Kalkulátor</a>
-      <a href="/kapcsolat.html">Kapcsolat</a>
-      <a href="/adatvedelem.html">Adatkezelési tájékoztató</a>
-      <a href="https://portal.kuperta.hu" id="portal-link">Belépés munkatársaknak</a>
+    <div class="wrap">
+      <p class="footer-note">Az oldalon szereplő árak nettó árak, ÁFA nélkül. Minden munka előtt írásos, tételes árajánlatot küldünk. A kalkulátor és a főoldali grafikon szemléltető becslés, nem minősül pénzügyi tanácsadásnak.</p>
+      <nav class="footer-cols" aria-label="Lábléc">
+        <div>
+          <h2>Szolgáltatások</h2>
+          <a href="/kapcsolat.html?tema=cashflow">Cash-flow és likviditás</a>
+          <a href="/kapcsolat.html?tema=tax">Adótanácsadás</a>
+          <a href="/kapcsolat.html?tema=loan">Finanszírozás és hitel</a>
+          <a href="/kapcsolat.html?tema=grant">Pályázatok</a>
+          <a href="/kapcsolat.html?tema=business_plan">Üzleti terv és indulás</a>
+        </div>
+        <div>
+          <h2>Eszközök</h2>
+          <a href="/kalkulator.html">Likviditás-kalkulátor</a>
+          <a href="/#szolgaltatasok">Árlista</a>
+          <a href="/#gyik">Gyakori kérdések</a>
+        </div>
+        <div>
+          <h2>Kuperta</h2>
+          <a href="/kapcsolat.html">Kapcsolat</a>
+          <a href="/adatvedelem.html">Adatkezelési tájékoztató</a>
+          <a href="https://portal.kuperta.hu" id="portal-link">Belépés munkatársaknak</a>
+        </div>
+        <div>
+          <h2>Pénzügyi fogyasztóvédelem</h2>
+          <a href="https://www.mnb.hu/fogyasztovedelem" rel="noopener" target="_blank">MNB Pénzügyi Navigátor</a>
+          <a href="https://www.mnb.hu/bekeltetes" rel="noopener" target="_blank">Pénzügyi Békéltető Testület</a>
+        </div>
+      </nav>
+      <div class="footer-bottom">
+        <a href="/" class="logo"><img src="/img/logo.png" width="1288" height="238" alt="Kuperta – Az összetett pénzügy!"></a>
+        <p class="company-info">
+          <span>© 2026 Kuperta Kft.</span>
+          <span>Székhely: 2230 Gyömrő, Kossuth Ferenc utca 34/A</span>
+          <span>Cégjegyzékszám: 13-09-118489</span>
+          <span>Adószám: 14231603-2-13</span>
+        </p>
+      </div>
     </div>
-    <p class="wrap company-info">
-      <span>Kuperta Kft.</span>
-      <span>Székhely: 2230 Gyömrő, Kossuth Ferenc utca 34/A</span>
-      <span>Cégjegyzékszám: 13-09-118489</span>
-      <span>Adószám: 14231603-2-13</span>
-    </p>
-    <p class="wrap consumer-links">
-      Pénzügyi fogyasztóvédelem:
-      <a href="https://www.mnb.hu/fogyasztovedelem" rel="noopener" target="_blank">MNB Pénzügyi Navigátor</a>
-      <a href="https://www.mnb.hu/bekeltetes" rel="noopener" target="_blank">Pénzügyi Békéltető Testület</a>
-    </p>
   </footer>
   <a href="#tartalom" class="to-top" aria-label="Vissza az oldal tetejére" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14 L12 8 L18 14"/></svg></a>
 </body>

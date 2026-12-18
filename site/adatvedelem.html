@@ -20,6 +20,7 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menü</button>
       <nav id="main-nav" aria-label="Fő navigáció">
         <a href="/#szakteruletek">Szolgáltatások</a>
+        <a href="/#szolgaltatasok">Árak</a>
         <a href="/#folyamat">Hogyan dolgozunk</a>
         <a href="/kalkulator.html">Kalkulátor</a>
         <a href="/kapcsolat.html" class="nav-cta">Kapcsolat</a>
@@ -51,24 +52,45 @@
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-row">
-      <a href="/" class="logo"><img src="/img/logo.png" width="1288" height="238" alt="Kuperta – Az összetett pénzügy!"></a>
-      <a href="/kalkulator.html">Kalkulátor</a>
-      <a href="/kapcsolat.html">Kapcsolat</a>
-      <a href="/adatvedelem.html">Adatkezelési tájékoztató</a>
-      <a href="https://portal.kuperta.hu" id="portal-link">Belépés munkatársaknak</a>
+    <div class="wrap">
+      <p class="footer-note">Az oldalon szereplő árak nettó árak, ÁFA nélkül. Minden munka előtt írásos, tételes árajánlatot küldünk. A kalkulátor és a főoldali grafikon szemléltető becslés, nem minősül pénzügyi tanácsadásnak.</p>
+      <nav class="footer-cols" aria-label="Lábléc">
+        <div>
+          <h2>Szolgáltatások</h2>
+          <a href="/kapcsolat.html?tema=cashflow">Cash-flow és likviditás</a>
+          <a href="/kapcsolat.html?tema=tax">Adótanácsadás</a>
+          <a href="/kapcsolat.html?tema=loan">Finanszírozás és hitel</a>
+          <a href="/kapcsolat.html?tema=grant">Pályázatok</a>
+          <a href="/kapcsolat.html?tema=business_plan">Üzleti terv és indulás</a>
+        </div>
+        <div>
+          <h2>Eszközök</h2>
+          <a href="/kalkulator.html">Likviditás-kalkulátor</a>
+          <a href="/#szolgaltatasok">Árlista</a>
+          <a href="/#gyik">Gyakori kérdések</a>
+        </div>
+        <div>
+          <h2>Kuperta</h2>
+          <a href="/kapcsolat.html">Kapcsolat</a>
+          <a href="/adatvedelem.html">Adatkezelési tájékoztató</a>
+          <a href="https://portal.kuperta.hu" id="portal-link">Belépés munkatársaknak</a>
+        </div>
+        <div>
+          <h2>Pénzügyi fogyasztóvédelem</h2>
+          <a href="https://www.mnb.hu/fogyasztovedelem" rel="noopener" target="_blank">MNB Pénzügyi Navigátor</a>
+          <a href="https://www.mnb.hu/bekeltetes" rel="noopener" target="_blank">Pénzügyi Békéltető Testület</a>
+        </div>
+      </nav>
+      <div class="footer-bottom">
+        <a href="/" class="logo"><img src="/img/logo.png" width="1288" height="238" alt="Kuperta – Az összetett pénzügy!"></a>
+        <p class="company-info">
+          <span>© 2026 Kuperta Kft.</span>
+          <span>Székhely: 2230 Gyömrő, Kossuth Ferenc utca 34/A</span>
+          <span>Cégjegyzékszám: 13-09-118489</span>
+          <span>Adószám: 14231603-2-13</span>
+        </p>
+      </div>
     </div>
-    <p class="wrap company-info">
-      <span>Kuperta Kft.</span>
-      <span>Székhely: 2230 Gyömrő, Kossuth Ferenc utca 34/A</span>
-      <span>Cégjegyzékszám: 13-09-118489</span>
-      <span>Adószám: 14231603-2-13</span>
-    </p>
-    <p class="wrap consumer-links">
-      Pénzügyi fogyasztóvédelem:
-      <a href="https://www.mnb.hu/fogyasztovedelem" rel="noopener" target="_blank">MNB Pénzügyi Navigátor</a>
-      <a href="https://www.mnb.hu/bekeltetes" rel="noopener" target="_blank">Pénzügyi Békéltető Testület</a>
-    </p>
   </footer>
   <a href="#tartalom" class="to-top" aria-label="Vissza az oldal tetejére" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14 L12 8 L18 14"/></svg></a>
 </body>

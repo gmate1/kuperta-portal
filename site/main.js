@@ -297,31 +297,28 @@ const topicForService = (name) => {
   return 'other';
 };
 const huf = new Intl.NumberFormat('hu-HU', { maximumFractionDigits: 0 });
-async function loadPrices(tbody) {
+async function loadPrices(grid) {
   try {
     const res = await fetch('/api/public/services');
     if (!res.ok) return; // marad a statikus lista
     const services = await res.json();
     if (!services.length) return;
-    tbody.replaceChildren(...services.map((s) => {
-      const tr = document.createElement('tr');
-      const th = document.createElement('th');
-      th.scope = 'row';
-      th.textContent = s.name.replace(/\s*\(óradíj\)$/, '');
-      const desc = document.createElement('td');
-      desc.textContent = s.description || '';
-      const price = document.createElement('td');
-      price.className = 'num';
-      price.textContent = `${huf.format(Number(s.unit_price))} Ft / ${s.unit}`;
-      const ask = document.createElement('td');
-      ask.className = 'ask';
-      const link = document.createElement('a');
+    const node = (tag, cls, text) => {
+      const n = document.createElement(tag);
+      if (cls) n.className = cls;
+      if (text !== undefined) n.textContent = text;
+      return n;
+    };
+    grid.replaceChildren(...services.map((s) => {
+      const card = node('article', 'price-card');
+      const price = node('p', 'price', `${huf.format(Number(s.unit_price))} Ft `);
+      price.append(node('span', '', `/ ${s.unit}`));
+      const link = node('a', 'more', 'Ajánlatot kérek');
       link.href = `/kapcsolat.html?tema=${topicForService(s.name)}`;
-      link.textContent = 'Ajánlatot kérek';
-      ask.append(link);
-      tr.append(th, desc, price, ask);
-      return tr;
+      card.append(node('h3', '', s.name.replace(/\s*\(óradíj\)$/, '')), node('p', '', s.description || ''), price, link);
+      return card;
     }));
+    grid.querySelectorAll('.price-card').forEach((c) => c.classList.add('is-in'));
   } catch {
     /* hálózati hiba: marad a statikus lista */
   }
@@ -456,11 +453,12 @@ function setupMenu(header) {
 // Csoportonként egymás után (kis késleltetéssel) úsznak be. Ami betöltéskor már
 // látszik, azt nem rejtjük el, így nincs villanás.
 const REVEAL_GROUPS = [
-  '.audience > h2, .audience-list > div',
-  '.pillars > .pillar',
+  '.hero > *',
   '.stats > li',
   '.section-head > *',
-  '.price-list tbody tr',
+  '.pillars > .pillar',
+  '.audience > h2, .audience-list > div',
+  '.price-grid > .price-card',
   '.process > h2, .steps > li',
   '.faq > h2, .faq-list > details',
   '.cta-row > *',
